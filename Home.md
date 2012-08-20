@@ -1,1 +1,1 @@
-Welcome to the brainYard wiki!
+This is my collection of illustrations of CS fundamentals, puzzlers, corner cases, tips and tricks, brain teasers and such.
