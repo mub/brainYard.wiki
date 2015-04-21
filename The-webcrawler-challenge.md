@@ -32,7 +32,7 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 * "Word specification" :: A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
 * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
 * A list of ignored words such as "the", "off", "out" etc.
-* Odometer setting: caching frequency (TBD)
+* Odometer setting: flushing frequency (TBD)
   
 
 # Implementation notes.
