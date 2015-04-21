@@ -17,7 +17,7 @@ Write a Java application as follows:
     * `word`: `VARCHAR(48)`
     * `frequency`: `INTEGER`.
 
-* Algorithm
+* <b>Algorithm</b>
 
     * Parse the body if the Web page, extract the words and frequencies into the data structure described in the <b>Output</b> section. Ignore the words that don't match a "word specification" described in the <b>Parameters</b> section.
     * Recursively apply the above to any URL encountered on the page. All the word frequencies should apply to the all URLs scanned so far throughout, i.e. note that the URL is not part of the deliverable data structure described in the <b>Output</b> section.
