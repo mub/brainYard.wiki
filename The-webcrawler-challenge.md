@@ -19,7 +19,7 @@ Write a Java application as follows:
 
 * <b>Algorithm</b>
 
-    * Parse the body if the Web page, extract the words and frequencies into the data structure described in the <b>Output</b> section. Ignore the words that don't match a "word specification" described in the <b>Parameters</b> section.
+    * Parse the body if the Web page, extract the words and frequencies into the data structure described in the <b>Output</b> section. Ignore the words that don't match a "word specification" described in the <b>Configuration</b> section.
     * *Recursively* apply the above step to any URL encountered on the page. All the word frequencies should apply to the all URLs scanned so far throughout, i.e. note that the URL is not part of the deliverable data structure described in the <b>Output</b> section.
         * Do not enter URLs with the `host:port/dir/path` combination already scanned.
         * Do not implement any security aspects such as log ins, certificates etc. If the web site refuses connection for any reason, log an error and exit
@@ -30,7 +30,7 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 
 * along with the rest of the runtime parameters.
 * Maximum URL depth: do not scan the whole Web. 
-* A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
+* "Word specification" :: A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
 * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
 * A list of ignored words such as "the", "off", "out" etc.
   
