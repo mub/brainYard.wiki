@@ -40,8 +40,8 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 
 ## The Database choice
 
-* Plaintext file. Won't work: need to update frequencies in a multi-tasking environment with odometer..
-* a simple embeddable RDBMS such as Apache Derby or H2 - seems like a logical choice.
+* <b>Plaintext file</b> -- won't work: need to update frequencies in a multi-tasking environment with odometer..
+* a simple <b>embeddable RDBMS</b> such as Apache Derby or H2 - seems like a logical choice.
 
 ## Persistence layer
 
