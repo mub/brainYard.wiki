@@ -1,0 +1,33 @@
+# Requirements:
+
+
+## Original wording
+
+Write a java application that accepts a URL (`www.yahoo.com`, for example). Crawl the page the URL references. Determine all the words that aren't part of the HTML on the page and the frequency counts for each. The results should be stored in a database. 
+
+## Clarifications 1
+
+Write a Java application as follows:
+
+* <b>Input</b> - a URL with a full format of `protocol://host:port/dir/path?param=value` or partial format `host:port/dir/path?param=value` specification i.e. either `http://www.yahoo.com` or `www.yahoo.com`. If the protocol prefix is missing, assume `http`. 
+    * The following protocol(s) should be supported:
+         * `HTTP`
+    * Deliver the gateway URL via `YAML` - formatted configuration file along with the rest of the runtime parameters.
+
+* <b>Output</b> - word frequencies stored in the database, in an entity with the 2 fields, indexed and PK'ed by `word`:
+    * `word`: `VARCHAR(48)`
+    * `frequency`: `INTEGER`.
+
+* Algorithm
+
+    * Parse the body if the Web page, extract the words and frequencies into the data structure described in the <b>Output</b> section. Ignore the words that don't match a "word specification" described in the <b>Parameters</b> section.
+    * Recursively apply the above to any URL encountered on the page. All the word frequencies should apply to the all URLs scanned so far throughout, i.e. note that the URL is not part of the deliverable data structure described in the <b>Output</b> section.
+    * Do not enter URLs with the `host:port/dir/path` combination already scanned.
+    * Do not implement any security aspects such as log ins, certificates etc. If the web site refuses connection for any reason, log an error and exit
+
+* <b>Parameters</b>
+    * Maximum URL depth: do not scan the whole Web. 
+    * A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
+    * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
+    * A list of ignored words such as "the", "off", "out" etc.
+  
