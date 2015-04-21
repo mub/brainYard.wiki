@@ -45,6 +45,6 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 
 ## Persistence layer
 
-Make it very thin with minimal abstraction. A method of registering a new word like 'public void encountered(final String word) {....}` should suffice. Any implementation could be plugged into it as needed.
+Make it very thin with minimal abstraction. A method of registering a new word like `public void encountered(final String word) {....}` should suffice. Any implementation could be plugged into it as needed.
 
 ## Caching and flushing
