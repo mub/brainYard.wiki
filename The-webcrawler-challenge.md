@@ -40,15 +40,11 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 
 ## The Database choice
 
-* Plaintext file. For this challenge, seems like a logical choice.
-    * Pros:
-        * Simplicity
-* a simple embeddable RDBMS such as Apache Derby or H2:
-    * Pros:
-        * Scalability
+* Plaintext file. Won't work: need to update frequencies in a multi-tasking environment with odometer..
+* a simple embeddable RDBMS such as Apache Derby or H2 - seems like a logical choice.
 
 ## Persistence layer
 
-Make it very thin with either minimal or no abstraction.
+Make it very thin with minimal abstraction. A method of registering a new word like 'public void encountered(final String word) {....}` should suffice. Any implementation could be plugged into it as needed.
 
 ## Caching and flushing
