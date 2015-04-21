@@ -33,4 +33,22 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 * "Word specification" :: A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
 * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
 * A list of ignored words such as "the", "off", "out" etc.
+* Odometer setting: caching frequency (TBD)
   
+
+# Implementation notes.
+
+## The Database choice
+
+* Plaintext file. For this challenge, seems like a logical choice.
+    * Pros:
+        * Simplicity
+* a simple embeddable RDBMS such as Apache Derby or H2:
+    * Pros:
+        * Scalability
+
+## Persistence layer
+
+Make it very thin with either minimal or no abstraction.
+
+## Caching and flushing
