@@ -28,7 +28,6 @@ Write a Java application as follows:
 
 Configuration should be made available to the runnable via a `YAML` - formatted plaintext file.
 
-* along with the rest of the runtime parameters.
 * Maximum URL depth: do not scan the whole Web. 
 * "Word specification" :: A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
 * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
