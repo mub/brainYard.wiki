@@ -45,6 +45,8 @@ Configuration should be made available to the runnable via a `YAML` - formatted 
 ## Persistence layer
 
 Make it very thin with minimal abstraction. A method of registering a new word encounter like 
-</br>`public void encountered(final String word) {....}`<br/> -- should suffice. Any implementation could be plugged into it as needed.
+</br>`public void encountered(final String word, final int count) {....}`<br/> -- should suffice. Any implementation could be plugged into it as needed.
 
 ## Caching and flushing
+
+The "words encountered" event should be made thread-safe with the parallel crawlers on the Java side. An alternative would be reliance on a RDBMS "Isolation level" but that's a slippery slope. It would place the issue where it does not logically belong and make concrete persistence layer update/replacement more difficult.
