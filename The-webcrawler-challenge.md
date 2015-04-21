@@ -12,7 +12,6 @@ Write a Java application as follows:
 * <b>Input</b> - a URL with a full format of `protocol://host:port/dir/path?param=value` or partial format `host:port/dir/path?param=value` specification i.e. either `http://www.yahoo.com` or `www.yahoo.com`. If the protocol prefix is missing, assume `http`. 
     * The following protocol(s) should be supported:
          * `HTTP`
-    * Deliver the gateway URL via `YAML` - formatted configuration file along with the rest of the runtime parameters.
 
 * <b>Output</b> - word frequencies stored in the database, in an entity with the 2 fields, indexed and PK'ed by `word`:
     * `word`: `VARCHAR(48)`
@@ -25,7 +24,11 @@ Write a Java application as follows:
     * Do not enter URLs with the `host:port/dir/path` combination already scanned.
     * Do not implement any security aspects such as log ins, certificates etc. If the web site refuses connection for any reason, log an error and exit
 
-* <b>Parameters</b>
+* <b>Configuration</b>
+
+Configuration should be made available to the runnable via a `YAML` - formatted plaintext file.
+
+    * along with the rest of the runtime parameters.
     * Maximum URL depth: do not scan the whole Web. 
     * A RegEx of the word definition, what exactly constitutes a word. Example: `\w{3,}`
     * A List of RegEx of the URLs to be ignored. Example: `^https:\/\/.+$`
