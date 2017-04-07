@@ -3,7 +3,7 @@
 
 I've been using FP in Java quite successfully; [Google Guava](http://code.google.com/p/guava-libraries/)'s FP features helped me, in some cases, to decimate the pre-existing Java code leaving no room for bugs with that.
 
-[Scala ] (http://www.scala-lang.org/)took it next step up.
+[Scala](http://www.scala-lang.org/) took it next step up.
 
 To match those, out of the blue, I picked a very common progam developers like to poke at each other, the one [Lutz Prechelt](http://www.mi.fu-berlin.de/w/Main/LutzPrechelt) used back in 2000 to match 7 different languages. He never published the code he used, go figure. I wrote 100% of the Guava part, borrowed the most of Scala implementation from [Martin](http://en.wikipedia.org/wiki/Martin_Odersky) (fixed one small bug he had) and most the plain vanilla one from [Josh Bloch](http://en.wikipedia.org/wiki/Joshua_Bloch)
 
